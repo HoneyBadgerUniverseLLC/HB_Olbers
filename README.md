@@ -16,6 +16,10 @@ or a byte-for-byte copy of the historical RCA ROM.
 
 [HB Olbers for macOS](apple/macos/README.md) is a development candidate, not an App Store release.
 
+## PicoWare community ROMs
+
+[Six CC0 CHIP-8 games](roms/community/README.md) are provided for the PicoCalc edition. The collection is kept separate from the native VIP program library. See its [license and provenance](roms/community/LICENSES.md).
+
 ## Getting started
 
 ```sh
