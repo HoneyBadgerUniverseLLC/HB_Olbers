@@ -1,0 +1,42 @@
+{
+  "HB-Hello.ch8": {
+    "bytes": 106,
+    "sha256": "64a73e5712b6d8af58c4e53c37ff5dd0955fdbb225dcbd1a0b4ed64680b4a7f0",
+    "description": "HELLO WORLD in original 4x5 lettering"
+  },
+  "HB-Bounce.ch8": {
+    "bytes": 50,
+    "sha256": "ed94c462c4703683b81490c62213c3f8f6d65df82bf9b0c608901b9c72a66911",
+    "description": "Pixel moves and reflects at all four display edges"
+  },
+  "HB-Move.ch8": {
+    "bytes": 44,
+    "sha256": "45b34c20938e4884ecdd204814bd18f5aa2db1379722cc67ac5dce2b0dbf87cb",
+    "description": "Move cross sprite with CHIP-8 2/4/6/8"
+  },
+  "HB-Keytest.ch8": {
+    "bytes": 14,
+    "sha256": "923f4e00eaf89d6968ae6b47e33ee1e9db9ca3c18d5992d38e88d376381feddd",
+    "description": "Shows the hexadecimal code of each pressed key"
+  },
+  "HB-Collision.ch8": {
+    "bytes": 28,
+    "sha256": "a0be93f074ca5ac426edcd1aa23a1d14903a3e257dc39151f682644ad2fbebfb",
+    "description": "Displays 1 when XOR drawing detects a collision"
+  },
+  "HB-Random.ch8": {
+    "bytes": 24,
+    "sha256": "f011a99329ce5cd0802855fde1ab6f2df945cbd84fced44b0945c61f83cc7234",
+    "description": "Animated random pixel field"
+  },
+  "HB-Timer.ch8": {
+    "bytes": 32,
+    "sha256": "f4d4423dea2cc7efaddf9c6d48b3fb14a9d2cdd820584ec5c3c2c6eed86e640b",
+    "description": "Press any key: sets delay and sound timers for 30 ticks; display lights until expiry"
+  },
+  "HB-Honey-Hunt.ch8": {
+    "bytes": 72,
+    "sha256": "2ff1738f564549ade3db708c6e3123c7542dd926e5139ecaa2452c66bab3e7d2",
+    "description": "Original turn-based target hunt. 2/4/6/8 move; overlap target to score; hexadecimal score shown at top-left"
+  }
+}

@@ -1,0 +1,104 @@
+[
+  {
+    "title": "Flight Runner",
+    "authors": [
+      "TodPunk"
+    ],
+    "license": "CC0-1.0",
+    "archive_id": "flightrunner",
+    "source_url": "https://github.com/JohnEarnest/chip8Archive/tree/761e3ffc63f43e6a849e80714122feff2afca208/src/flightrunner",
+    "original_rom": "roms/flightrunner.ch8",
+    "file": "Flight-Runner.ch8",
+    "original_bytes": 295,
+    "bytes": 296,
+    "padding_bytes": 1,
+    "original_sha256": "982b4799ec822369ea26f0884669fd23caeec805d10e5e9caff434e0851b2e5e",
+    "sha256": "8758d0fd4faead0935b2f0e76148a8720b26ef72f86da7a660dc0cd640f47f4b",
+    "cycles_per_frame": 16
+  },
+  {
+    "title": "Mini Lights Out",
+    "authors": [
+      "tobiasvl"
+    ],
+    "license": "CC0-1.0",
+    "archive_id": "mini-lights-out",
+    "source_url": "https://github.com/JohnEarnest/chip8Archive/tree/761e3ffc63f43e6a849e80714122feff2afca208/src/mini-lights-out",
+    "original_rom": "roms/mini-lights-out.ch8",
+    "file": "Mini-Lights-Out.ch8",
+    "original_bytes": 563,
+    "bytes": 564,
+    "padding_bytes": 1,
+    "original_sha256": "4a26361e2e0ec7693f8d56b0cbce47f5f39413a5a7e47b2d895cdf4148c04358",
+    "sha256": "1b86334e42672d9694f543ea839f6637e65e6391de7fae908e97216bd740858f",
+    "cycles_per_frame": 8
+  },
+  {
+    "title": "Bad Kaiju Ju",
+    "authors": [
+      "MattBooth"
+    ],
+    "license": "CC0-1.0",
+    "archive_id": "BadKaiJuJu",
+    "source_url": "https://github.com/JohnEarnest/chip8Archive/tree/761e3ffc63f43e6a849e80714122feff2afca208/src/BadKaiJuJu",
+    "original_rom": "roms/BadKaiJuJu.ch8",
+    "file": "Bad-Kaiju-Ju.ch8",
+    "original_bytes": 346,
+    "bytes": 346,
+    "padding_bytes": 0,
+    "original_sha256": "8ca9074c554d48ebf61242132a58f88c5f7508a1330b5ea16bbb4234a83cbd80",
+    "sha256": "8ca9074c554d48ebf61242132a58f88c5f7508a1330b5ea16bbb4234a83cbd80",
+    "cycles_per_frame": 8
+  },
+  {
+    "title": "TOMB STON TIPP",
+    "authors": [
+      "TomRintjema"
+    ],
+    "license": "CC0-1.0",
+    "archive_id": "tombstontipp",
+    "source_url": "https://github.com/JohnEarnest/chip8Archive/tree/761e3ffc63f43e6a849e80714122feff2afca208/src/tombstontipp",
+    "original_rom": "roms/tombstontipp.ch8",
+    "file": "Tomb-Ston-Tipp.ch8",
+    "original_bytes": 492,
+    "bytes": 492,
+    "padding_bytes": 0,
+    "original_sha256": "f3d2e3590aa69c0d98804087c400f5847f956e1aca880effdbdec06b4eac5c41",
+    "sha256": "f3d2e3590aa69c0d98804087c400f5847f956e1aca880effdbdec06b4eac5c41",
+    "cycles_per_frame": 8
+  },
+  {
+    "title": "Octo Rancher",
+    "authors": [
+      "SystemLogoff"
+    ],
+    "license": "CC0-1.0",
+    "archive_id": "octorancher",
+    "source_url": "https://github.com/JohnEarnest/chip8Archive/tree/761e3ffc63f43e6a849e80714122feff2afca208/src/octorancher",
+    "original_rom": "roms/octorancher.ch8",
+    "file": "Octo-Rancher.ch8",
+    "original_bytes": 3284,
+    "bytes": 3284,
+    "padding_bytes": 0,
+    "original_sha256": "61c76586b85a8289fae78c89f8326327fc01bcb7b9f98b37f8579df305e736d8",
+    "sha256": "61c76586b85a8289fae78c89f8326327fc01bcb7b9f98b37f8579df305e736d8",
+    "cycles_per_frame": 8
+  },
+  {
+    "title": "Fuse",
+    "authors": [
+      "JohnEarnest"
+    ],
+    "license": "CC0-1.0",
+    "archive_id": "fuse",
+    "source_url": "https://github.com/JohnEarnest/chip8Archive/tree/761e3ffc63f43e6a849e80714122feff2afca208/src/fuse",
+    "original_rom": "roms/fuse.ch8",
+    "file": "Fuse.ch8",
+    "original_bytes": 424,
+    "bytes": 424,
+    "padding_bytes": 0,
+    "original_sha256": "15741b8a4bf581ce4e3bfc2d7fc8a79080a20b68c1d06c24f28f8a0072a327c6",
+    "sha256": "15741b8a4bf581ce4e3bfc2d7fc8a79080a20b68c1d06c24f28f8a0072a327c6",
+    "cycles_per_frame": 16
+  }
+]
