@@ -329,12 +329,31 @@ class WebFrontend:
 
         return Handler
 
+    @staticmethod
+    def _discard_rejected_post(handler: BaseHTTPRequestHandler) -> None:
+        # Closing a TCP connection with an unread request body can reset it
+        # before the peer receives the HTTP error (notably on Windows).
+        # Consume only a small, explicitly framed body. Never parse it,
+        # accept chunked framing, or drain an unbounded or ambiguous length.
+        if handler.command != "POST" or handler.headers.get("Transfer-Encoding"):
+            return
+        lengths = handler.headers.get_all("Content-Length", [])
+        if len(lengths) != 1:
+            return
+        try:
+            length = int(lengths[0])
+            if 0 < length <= 8192:
+                handler.rfile.read(length)
+        except (ValueError, OSError):
+            pass
+
     def _local_request(self, handler: BaseHTTPRequestHandler) -> bool:
         # Reject DNS rebinding and cross-origin browser requests. Non-browser
         # local clients may omit Origin; JSON requests cannot be simple forms.
         if (handler.headers.get_all("Host") != [self._authority]
                 or handler.headers.get("Origin") not in (None, self.url.rstrip("/"))
                 or handler.headers.get("Sec-Fetch-Site") == "cross-site"):
+            self._discard_rejected_post(handler)
             self._send_json(handler, 403, {"ok": False, "error": "local requests only"})
             return False
         return True
@@ -354,6 +373,7 @@ class WebFrontend:
         if not self._local_request(handler):
             return
         if handler.headers.get_content_type() != "application/json":
+            self._discard_rejected_post(handler)
             self._send_json(handler, 415, {"ok": False, "error": "JSON required"})
             return
         try:
@@ -362,6 +382,7 @@ class WebFrontend:
                 raise ValueError("one content length required")
             length = int(lengths[0])
             if not 0 < length <= 4096:
+                self._discard_rejected_post(handler)
                 self._send_json(handler, 413, {"ok": False, "error": "invalid body size"})
                 return
             raw = handler.rfile.read(length)
