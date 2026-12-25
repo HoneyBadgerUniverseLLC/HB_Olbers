@@ -32,3 +32,5 @@ The emulator also includes an assembler, debugger, monitor and program library.
 [Roadmap](docs/ROADMAP.md)
 
 MIT; see [NOTICE](NOTICE) for provenance and licensing.
+
+Maintained by Honey Badger Universe LLC. Existing copyright, license grants and third-party notices remain in effect.
