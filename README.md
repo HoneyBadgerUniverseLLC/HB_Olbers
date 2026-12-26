@@ -2,6 +2,8 @@
 
 # HB Olbers
 
+[Project Wiki](https://github.com/HoneyBadgerUniverseLLC/HB_Olbers/wiki)
+
 Formerly HB COSMAC (Apple development name HB 1802 Lab). Named for Heinrich Wilhelm Olbers, who discovered Pallas in 1802. Independent educational software; not affiliated with RCA or its successors. Existing CLI and Python package identifiers remain compatible.
 
 An emulator of the RCA COSMAC VIP, with CHIP-8 as its primary application.
