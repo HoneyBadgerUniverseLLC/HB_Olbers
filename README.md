@@ -2,6 +2,10 @@
 
 # HB Olbers
 
+<!-- hbu-portfolio-badges -->
+[![Ci](https://github.com/HoneyBadgerUniverseLLC/HB_Olbers/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/HoneyBadgerUniverseLLC/HB_Olbers/actions/workflows/ci.yml) [![Release](https://img.shields.io/github/v/release/HoneyBadgerUniverseLLC/HB_Olbers?include_prereleases)](https://github.com/HoneyBadgerUniverseLLC/HB_Olbers/releases) [![License](https://img.shields.io/github/license/HoneyBadgerUniverseLLC/HB_Olbers)](https://github.com/HoneyBadgerUniverseLLC/HB_Olbers/blob/main/LICENSE)
+<!-- /hbu-portfolio-badges -->
+
 [Project Wiki](https://github.com/HoneyBadgerUniverseLLC/HB_Olbers/wiki)
 
 Formerly HB COSMAC (Apple development name HB 1802 Lab). Named for Heinrich Wilhelm Olbers, who discovered Pallas in 1802. Independent educational software; not affiliated with RCA or its successors. Existing CLI and Python package identifiers remain compatible.
