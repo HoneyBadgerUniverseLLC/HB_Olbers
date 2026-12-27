@@ -471,6 +471,7 @@ class WebFrontendTests(unittest.TestCase):
         self.assertEqual(request(valid, {**json_type, "Origin": "https://other.example"}), 403)
         self.assertEqual(request(valid, {"Content-Type": "text/plain"}), 415)
         self.assertEqual(request(b" " * 4097, json_type), 413)
+        self.assertEqual(request(b" " * 8192, json_type), 413)
         self.assertEqual(request(b"[]", json_type), 400)
         self.assertEqual(request(b'{"key":5,"down":"false"}', json_type), 400)
         self.assertEqual(request(b'{"key":99,"down":true}', json_type), 400)
