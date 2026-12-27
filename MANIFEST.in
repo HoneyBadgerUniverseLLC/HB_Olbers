@@ -10,3 +10,5 @@ recursive-include roms *.ch8
 recursive-include examples *.ch8
 recursive-include tools *.py
 recursive-include tests *.py
+
+recursive-include roms/community *.md *.json SHA256SUMS

@@ -43,3 +43,8 @@ New in this repository, and not from Time Warp Studio:
   chip8/librarian.py         the program catalogue and the `new` template
   chip8/cli.py               run, library, new, dev, asm, info
   roms/, tests/, tools/
+
+Third-party community ROMs:
+
+  roms/community/           CC0-1.0 community CHIP-8 games for PicoWare;
+                            see roms/community/LICENSES.md and ROM-MANIFEST.json.
